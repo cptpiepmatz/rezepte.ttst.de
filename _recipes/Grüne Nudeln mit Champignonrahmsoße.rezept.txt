@@ -11,7 +11,7 @@ GrüneNudeln (5).jpg
 ;;Öl
 ;;Salz
 ;;Pfeffer
-;;Basilikum, gerebelt
+;;Petersilie
 
 [Zubereitung]
 Die Champignons putzen, das trockene Stielende abschneiden und in Scheiben
